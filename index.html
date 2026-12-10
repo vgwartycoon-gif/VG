@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VG | Vanguards - War Tycoon (Roblox)</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f5f6f8; --text: #14161a; --muted: #636b78;
+    --line: #e3e6ea; --accent: #2f5bea; --accent-text: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1115; --surface: #171a20; --text: #eceef2; --muted: #98a0ad;
+      --line: #262a32; --accent: #5b82ff; --accent-text: #0f1115;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
+  .logo { font-weight: 800; letter-spacing: 0.08em; font-size: 1.2rem; }
+  .nav-logo { width: 44px; height: 44px; border-radius: 10px; background: var(--surface); border: 1px dashed var(--line); display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 0.7rem; font-weight: 500; letter-spacing: 0; overflow: hidden; }
+  .nav-logo img { width: 100%; height: 100%; object-fit: contain; }
+  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+  nav a:hover { color: var(--text); }
+  header.hero { padding: 96px 0 72px; text-align: center; }
+  .logo-slot { width: 140px; height: 140px; margin: 0 auto 28px; border-radius: 24px; background: var(--surface); border: 1px dashed var(--line); display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 0.85rem; overflow: hidden; }
+  .logo-slot img { width: 100%; height: 100%; object-fit: contain; }
+  .game { display: inline-block; margin-bottom: 12px; padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 0.85rem; }
+  .hero h1 { font-size: clamp(2.6rem, 8vw, 4.5rem); letter-spacing: 0.04em; line-height: 1.1; }
+  .hero p { color: var(--muted); max-width: 480px; margin: 16px auto 32px; font-size: 1.1rem; }
+  .btn { display: inline-block; padding: 12px 28px; border-radius: 8px; background: var(--accent); color: var(--accent-text); font-weight: 600; text-decoration: none; }
+  .btn:hover { opacity: 0.9; }
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.5rem; margin-bottom: 8px; }
+  .sub { color: var(--muted); margin-bottom: 28px; }
+  .roster { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+  .member { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .member strong { display: block; }
+  .member span { color: var(--muted); font-size: 0.9rem; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+  .shot { aspect-ratio: 16 / 9; background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: 0.9rem; overflow: hidden; }
+  .shot img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; transition: transform 0.2s; }
+  .shot img:hover { transform: scale(1.03); }
+  .lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(0, 0, 0, 0.88); display: none; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+  .lightbox.open { display: flex; }
+  .lightbox img { max-width: 100%; max-height: 100%; border-radius: 8px; box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5); }
+  .lightbox button { position: absolute; top: 16px; right: 20px; background: none; border: 0; color: #fff; font-size: 2rem; line-height: 1; cursor: pointer; }
+  .join { text-align: center; }
+  .join p { color: var(--muted); margin-bottom: 24px; }
+  .or { color: var(--muted); font-size: 0.9rem; margin: 14px 0 0; }
+  .or strong { color: var(--text); }
+  .join .or { margin-bottom: 0; }
+  footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <nav>
+    <div class="logo nav-logo" data-logo>Logo</div>
+    <div>
+      <a href="#roster">Roster</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#join">Join</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="logo-slot" data-logo>Logo</div>
+    <div class="game">War Tycoon on Roblox</div>
+    <h1>Vanguards</h1>
+    <p>Faction in War Tycoon(roblox), a pretty strong one, noted by many, despite its low member count</p><br>
+    <p>Join VG Today! </p>
+    
+    <a class="btn" href="https://discord.gg/vrwtUDXwAB">Join the Discord</a>
+    <p class="or">OR message <strong>6ga97</strong> on Discord</p>
+  </header>
+
+  <section id="roster">
+    <h2>Roster</h2>
+    <p class="sub">Notable members of VG. You can be next!</p>
+    <!--<p class="sub">Only members in VG, currently. You can be next!</p> -->
+    <div class="roster">
+      <div class="member"><strong>VG_6ga97/6ga97</strong><span>Leader</span></div>
+      <div class="member"><strong>VG_29pzu/6ga97</strong><span>Co-leader</span></div>
+      <div class="member"><strong>Raven48/Noicebox127</strong><span>Co-leader</span><br>
+        <span>Sadly, he has disappeared, and we have yet to find him.</span></div>
+      <div class="member"><strong>reverent/ZachPogi10115</strong><span>Elder</span></div>
+      <div class="member"><strong>hippoflakes/hippoflakes</strong><span>Elder</span></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p class="sub"></p>
+    <div class="gallery" id="gallery-grid"></div>
+  </section>
+
+  <section id="join" class="join">
+    <h2>Want to join?</h2>
+    <p>You can join our discord server(pretty inactive, sadly) today!</p>
+    <a class="btn" href="https://discord.gg/vrwtUDXwAB">Join VG on Discord</a>
+    <p class="or">OR message <strong>6ga97</strong> on Discord</p>
+  </section>
+
+  <footer>VG (Vanguards) &middot; War Tycoon faction on Roblox &middot; Not affiliated with Roblox or Kizmotek.</footer>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer">
+  <button type="button" aria-label="Close">&times;</button>
+  <img alt="">
+</div>
+
+<script>
+  // ===== gallery & uh logo =====
+  const LOGO = "https://files.catbox.moe/ry2vst.png";
+  const GALLERY = [
+    "https://files.catbox.moe/e1igyj.png",
+    "https://files.catbox.moe/q14p3t.png",
+    "https://files.catbox.moe/1ddbhm.png"
+  ];
+  // ===================================================================================
+  const isSet = u => u && !u.includes("XXXXXX");
+  function img(src, alt) {
+    const i = document.createElement("img");
+    i.src = src; i.alt = alt; i.loading = "lazy"; i.referrerPolicy = "no-referrer";
+    return i;
+  }
+  if (isSet(LOGO)) {
+    document.querySelectorAll("[data-logo]").forEach(el => { el.textContent = ""; el.append(img(LOGO, "logo")); });
+  }
+
+  // click 2 zoom lightbox
+  const box = document.getElementById("lightbox");
+  const boxImg = box.querySelector("img");
+  const openBox = (src, alt) => { boxImg.src = src; boxImg.alt = alt; box.classList.add("open"); };
+  const closeBox = () => { box.classList.remove("open"); boxImg.src = ""; };
+  box.addEventListener("click", closeBox);
+  document.addEventListener("keydown", e => { if (e.key === "Escape") closeBox(); });
+
+  const grid = document.getElementById("gallery-grid");
+  GALLERY.forEach((u, n) => {
+    const d = document.createElement("div"); d.className = "shot";
+    if (isSet(u)) {
+      const i = img(u, "VG screenshot " + (n + 1));
+      i.addEventListener("click", () => openBox(u, i.alt));
+      d.append(i);
+    } else d.textContent = "Screenshot " + (n + 1);
+    grid.append(d);
+  });
+</script>
+</body>
+</html>
